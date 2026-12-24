@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:46:38Z",
+  "generatedAt": "2026-12-24T13:36:22Z",
   "trades": {
     "path": "trades.json",
     "url": "https://connertate.github.io/fedtrades-data/trades.json",
     "contentType": "application/json",
     "schemaVersion": 1,
-    "lastUpdated": "2026-12-22T13:46:38Z",
+    "lastUpdated": "2026-12-24T13:36:22Z",
     "cutoffDate": "2026-01-01",
-    "totalReports": 571,
-    "totalLineItems": 5564,
-    "totalRepresentatives": 136,
-    "sha256": "7867e435eb6c247e0ca472b33808d9931361849598f96796f78daf306208dba4",
-    "bytes": 2689692
+    "totalReports": 576,
+    "totalLineItems": 8301,
+    "totalRepresentatives": 137,
+    "sha256": "5a1522eaeb55b48db07b509f5174dfd6282fb9c4638cbc2ae9cbc5cde1444012",
+    "bytes": 3742863
   }
 }
